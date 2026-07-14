@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  cloudweatherops:
+    build: .
+    container_name: cloudweatherops-app
+
+    ports:
+      - "8080:80"
+
+    restart: unless-stopped
